@@ -1,0 +1,8 @@
+.git
+.gitignore
+.DS_Store
+*.zip
+storage/installed.lock
+storage/uploads/*
+!storage/uploads/.gitkeep
+!storage/uploads/demo-java-cheatsheet.pdf
